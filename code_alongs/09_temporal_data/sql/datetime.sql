@@ -22,3 +22,17 @@ SELECT
     strftime(date, '%Y/%m/%d') AS format2,
     strftime(date, '%-d %b %Y') AS format3,
 FROM staging.holidays;
+
+-- str -> date
+SELECT 
+    christmas,
+    TYPEOF(christmas),
+    strptime(christmas, '%-y-%m/%d')::DATE AS christmas_date,
+    YEAR(christmas_date),
+    MONTH(christmas_date),
+    DAY(christmas_date),
+    WEEK(christmas_date),
+    WEEKDAY(christmas_date),
+FROM 
+(SELECT '26-12/24' AS christmas);
+
