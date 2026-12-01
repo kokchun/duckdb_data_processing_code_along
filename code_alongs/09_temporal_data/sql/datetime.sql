@@ -33,6 +33,7 @@ SELECT
     DAY(christmas_date),
     WEEK(christmas_date),
     WEEKDAY(christmas_date),
+    DATE_DIFF('day', TODAY(), christmas_date ) AS days_to_christmas
 FROM 
 (SELECT '26-12/24' AS christmas);
 
