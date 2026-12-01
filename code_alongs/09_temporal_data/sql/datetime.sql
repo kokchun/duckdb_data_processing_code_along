@@ -15,3 +15,7 @@ SELECT
  DATE_DIFF('day', date, today) AS days_since
 FROM staging.holidays;
 
+-- date -> str 
+SELECT
+    date
+FROM staging.holidays;
