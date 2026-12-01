@@ -17,5 +17,8 @@ FROM staging.holidays;
 
 -- date -> str 
 SELECT
-    date
+    date,
+    strftime(date, '%d/%m/%Y') AS format1,
+    strftime(date, '%Y/%m/%d') AS format2,
+    strftime(date, '%-d %b %Y') AS format3,
 FROM staging.holidays;
