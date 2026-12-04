@@ -54,3 +54,26 @@ SELECT
 FROM
     plant_care pc
     JOIN plants p ON pc.plant_id = p.plant_id; -- just JOIN -> INNER JOIN
+
+
+
+SELECT
+    p.plant_id,
+    p.plant_name,
+    p.type,
+    pc.water_schedule,
+    pc.sunlight
+FROM
+    plant_care pc
+    FULL JOIN plants p ON pc.plant_id = p.plant_id;
+
+
+SELECT
+    p.plant_id,
+    p.plant_name,
+    p.type,
+    pc.water_schedule,
+    pc.sunlight
+FROM
+    plant_care pc
+    CROSS JOIN plants p;
