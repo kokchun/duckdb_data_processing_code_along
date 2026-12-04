@@ -60,3 +60,4 @@ FROM
     actor
 WHERE first_name ILIKE 'J%R' AND last_name ILIKE 'D%S'
 ;
+
