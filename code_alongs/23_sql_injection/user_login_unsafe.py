@@ -1,12 +1,15 @@
 import duckdb
 from constants import DB_PATH 
 
-username = "alice"
-password = "supersecret1"
+username = input("Användarnamn: ") # "bob_the_builder" "alice"
+password = input("Lösenord: ") # "construction90" "supersecret1"
+
+# ';DROP TABLE users;--
+# ' OR '1'='1' --
 
 with duckdb.connect(DB_PATH) as conn:
-    results = conn.sql("FROM users;").df()
-    print(results)
+    # results = conn.sql("FROM users;").df()
+    # print(results)
     
     results = conn.sql(f"""--sql
         SELECT * FROM users 
