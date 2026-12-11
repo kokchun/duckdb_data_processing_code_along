@@ -2,7 +2,7 @@ import duckdb
 from constants import DB_PATH 
 
 username = "alice"
-password = "supersecret12"
+password = "supersecret1"
 
 with duckdb.connect(DB_PATH) as conn:
     results = conn.sql("FROM users;").df()
